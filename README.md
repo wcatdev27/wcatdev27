@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=180&section=header&text=João%20Miguel&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Minecraft%20%7C%20Full-Stack&descAlignY=60&descSize=17" width="100%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU_USUARIO)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wcatdev27)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](SEU_DISCORD)
 
 </div>
@@ -53,7 +53,7 @@ Atualmente, estou trabalhando na **Legacy Network**, um projeto que reúne desen
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO">
+<a href="https://github.com/wcatdev27">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=LegacyNetwork&hide_border=true&bg_color=0D1117&title_color=B026FF&icon_color=8A2BE2&text_color=FFFFFF" />
 </a>
 
@@ -89,7 +89,7 @@ Uma rede de servidores Minecraft em desenvolvimento, com foco em competitividade
 
 **Tecnologia, criatividade e desenvolvimento.**
 
-[![GitHub](https://img.shields.io/badge/MEU_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU_USUARIO)
+[![GitHub](https://img.shields.io/badge/MEU_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wcatdev27)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=100&section=footer" width="100%" />
 
